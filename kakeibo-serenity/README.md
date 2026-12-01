@@ -48,3 +48,12 @@ La dictée utilise la reconnaissance vocale du navigateur (Chrome, Edge, Safari)
 
 - Polices Google Fonts (Shippori Mincho, Zen Kaku Gothic New)
 - jsPDF 2.5.1 chargé depuis cdnjs, pour le PDF
+
+## Mettre en ligne sur Hostinger (site HTML)
+
+1. Dans `index.html`, remplissez le bloc `CONFIG` (WhatsApp, e-mail, lien de réservation). `siteUrl` est déjà renseigné.
+2. Connectez-vous à **hPanel** (hostinger.com), ouvrez **Sites web > Gérer** puis **Gestionnaire de fichiers**.
+3. Ouvrez le dossier **`public_html`**, créez un dossier **`kakeibo`**, puis importez-y `index.html`.
+4. Le carnet est alors accessible à l'adresse `https://www.serenitytravellife.com/kakeibo/` : vous pouvez déjà y renvoyer vos clientes par un simple lien.
+5. Pour l'afficher dans une page existante, ouvrez le fichier HTML de cette page dans le Gestionnaire de fichiers, et collez le contenu de `integration-hostinger.html` à l'endroit voulu.
+6. Testez sur téléphone, y compris le bouton « Dicter » (le site doit être en HTTPS, activé par défaut chez Hostinger).

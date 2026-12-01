@@ -1,0 +1,8 @@
+<!-- À coller dans la page HTML de votre site, à l'endroit où le carnet doit apparaître -->
+<iframe id="kakeibo" src="/kakeibo/index.html" title="Kakeibo Serenity" allow="microphone" style="width:100%;border:0;min-height:900px"></iframe>
+<script>
+addEventListener("message", function (e) {
+  if (e.origin === location.origin && e.data && e.data.type === "kakeibo-height")
+    document.getElementById("kakeibo").style.height = e.data.height + "px";
+});
+</script>

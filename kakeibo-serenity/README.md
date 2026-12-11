@@ -57,3 +57,10 @@ La dictée utilise la reconnaissance vocale du navigateur (Chrome, Edge, Safari)
 4. Le carnet est alors accessible à l'adresse `https://www.serenitytravellife.com/kakeibo/` : vous pouvez déjà y renvoyer vos clientes par un simple lien.
 5. Pour l'afficher dans une page existante, ouvrez le fichier HTML de cette page dans le Gestionnaire de fichiers, et collez le contenu de `integration-hostinger.html` à l'endroit voulu.
 6. Testez sur téléphone, y compris le bouton « Dicter » (le site doit être en HTTPS, activé par défaut chez Hostinger).
+
+## Logo
+
+Le logo de l'application est le lotus de Serenity Travel Life, détouré sur fond transparent pour se poser sur les couleurs de la page (clair, sombre, bandeau du PDF).
+- `assets/logo-lotus-transparent.png` : le lotus seul, fond transparent
+- `assets/logo-serenity-travel-life-original.png` : le logo complet d'origine (fond noir)
+Le logo est intégré dans `index.html` : pour le changer, remplacez les deux occurrences de l'image encodée (balise `<img>` de l'en-tête et constante `LOGO`).
